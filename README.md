@@ -13,5 +13,4 @@ Duophonic synthesizer. A duophonic analogue-style synthesizer with an original i
 ## Status
 
 - Windows 64-bit, VST3. Early release.
-- Native AAX for Pro Tools is planned (needs Avid developer signing).
 - The source code is not published.
